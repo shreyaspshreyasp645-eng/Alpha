@@ -1,0 +1,17 @@
+{
+  "name": "freightbid-live",
+  "version": "1.0.0",
+  "description": "FreightBid Live — Multi-Carrier Dynamic Freight Spot-Bidding & Route Slot Auction Platform with Automated Lowest-Bid Booking",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node src/db/seed.js",
+    "test": "node --test tests/freightbid.test.js",
+    "proof": "node scripts/proof.js",
+    "pptx": "powershell -ExecutionPolicy Bypass -File scripts/build_pptx.ps1"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "MIT"
+}
